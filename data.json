@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-11-28T17:51:22.085Z",
+    "generatedAt": "2026-11-28T23:03:57.149Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -57,7 +57,12 @@
         "date": "11.28",
         "weekday": "周六",
         "time": "22:30",
-        "iso": "2026-11-28T14:30:00Z"
+        "iso": "2026-11-28T14:30:00Z",
+        "result": {
+          "label": "最快",
+          "name": "安东内利",
+          "time": "1:22.400"
+        }
       },
       {
         "key": "Qualifying",
@@ -1079,46 +1084,46 @@
   },
   "news": [
     {
-      "title": "LIVE COVERAGE: All the action from Qualifying in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/live-coverage-qualifying-in-qatar-2026.7bvFDt8DoTdWy7ypbMykjN",
+      "title": "What are the tyre strategy options for the Qatar Grand Prix?",
+      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
       "source": "Formula 1",
-      "excerpt": "Live coverage of Saturday's Qualifying session for the 2026 Qatar Grand Prix.",
+      "excerpt": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
       "publishedAt": null
     },
     {
-      "title": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+      "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar GP practice sessions as the Silver Arrows head to qualifying with a huge advantage. Russell went quickest before halfway a",
-      "publishedAt": "2026-11-28T15:39:28.000Z"
+      "excerpt": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified s",
+      "publishedAt": "2026-11-28T21:54:18.000Z"
     },
     {
-      "title": "Antonelli and Mercedes sweep fastest practice times in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO",
+      "title": "What To Watch For in the Qatar Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
       "source": "Formula 1",
-      "excerpt": "Kimi Antonelli and Mercedes claimed a clean sweep of fastest times after topping Free Practice 3 ahead of the Qatar Grand Prix, the World Champion beating team mate George Russell ",
+      "excerpt": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,.",
       "publishedAt": null
     },
     {
-      "title": "AS IT HAPPENED: All the action from final practice in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-qatar-2026.tg0SyDKW7zSS95TpZSB3t",
+      "title": "F1 2026 qualifying head-to-head: Qatar GP",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying resul",
+      "publishedAt": "2026-11-28T21:36:44.000Z"
+    },
+    {
+      "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
+      "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
       "source": "Formula 1",
-      "excerpt": "Live coverage of Saturday's third practice session for the 2026 Qatar Grand Prix.",
+      "excerpt": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
       "publishedAt": null
     },
     {
-      "title": "Are Mercedes the team to beat in Qatar?",
-      "url": "https://www.formula1.com/en/latest/article/are-mercedes-the-team-to-beat-in-qatar.6iRbqa3JJ85o0bWNYQTlTl",
-      "source": "Formula 1",
-      "excerpt": "F1.com analyses the state of play after the first day of action at the Qatar Grand Prix.",
-      "publishedAt": null
-    },
-    {
-      "title": "Leclerc searching for answers after tricky Friday in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/it-looks-like-a-very-difficult-weekend-leclerc-searching-for-answers-after-tricky-friday-in-qatar.34CxxcaWerPPLl84sU9cZq",
-      "source": "Formula 1",
-      "excerpt": "Charles Leclerc reflected on Ferrari’s lack of pace in Qatar as Diego Ioverno offered reassurance over Lewis Hamilton’s stoppage in second practice.",
-      "publishedAt": null
+      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
+      "url": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "FIA president Mohammed Ben Sulayem has come under fire after he was spotted asking Mercedes' George Russell and McLaren's Lando Norris whether Qatar was more dangerous to visit tha",
+      "publishedAt": "2026-11-28T21:17:39.000Z"
     }
   ],
   "quotes": [
