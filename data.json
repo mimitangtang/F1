@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-11-29T12:45:19.196Z",
+    "generatedAt": "2026-11-29T21:01:27.457Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -11,84 +11,64 @@
   },
   "season": {
     "rounds": 23,
-    "completed": 21,
-    "remaining": 2,
-    "nextRound": 22
+    "completed": 22,
+    "remaining": 1,
+    "nextRound": 23
   },
   "nextRace": {
-    "round": 22,
-    "name": "卡塔尔",
-    "nameEn": "Qatar Grand Prix",
-    "circuit": "卢赛尔国际赛车场",
-    "circuitId": "losail",
-    "country": "Qatar",
-    "date": "2026-11-29",
-    "utc": "2026-11-29T16:00:00Z",
+    "round": 23,
+    "name": "阿布扎比",
+    "nameEn": "Abu Dhabi Grand Prix",
+    "circuit": "亚斯码头赛道",
+    "circuitId": "yas_marina",
+    "country": "UAE",
+    "date": "2026-12-06",
+    "utc": "2026-12-06T13:00:00Z",
     "sessions": [
       {
         "key": "FirstPractice",
         "label": "练习赛一",
-        "date": "11.27",
+        "date": "12.04",
         "weekday": "周五",
-        "time": "21:30",
-        "iso": "2026-11-27T13:30:00Z",
-        "result": {
-          "label": "最快",
-          "name": "安东内利",
-          "time": "1:23.217"
-        }
+        "time": "17:30",
+        "iso": "2026-12-04T09:30:00Z"
       },
       {
         "key": "SecondPractice",
         "label": "练习赛二",
-        "date": "11.28",
-        "weekday": "周六",
-        "time": "01:00",
-        "iso": "2026-11-27T17:00:00Z",
-        "result": {
-          "label": "最快",
-          "name": "安东内利",
-          "time": "1:23.077"
-        }
+        "date": "12.04",
+        "weekday": "周五",
+        "time": "21:00",
+        "iso": "2026-12-04T13:00:00Z"
       },
       {
         "key": "ThirdPractice",
         "label": "练习赛三",
-        "date": "11.28",
+        "date": "12.05",
         "weekday": "周六",
-        "time": "22:30",
-        "iso": "2026-11-28T14:30:00Z",
-        "result": {
-          "label": "最快",
-          "name": "安东内利",
-          "time": "1:22.400"
-        }
+        "time": "18:30",
+        "iso": "2026-12-05T10:30:00Z"
       },
       {
         "key": "Qualifying",
         "label": "排位赛",
-        "date": "11.29",
-        "weekday": "周日",
-        "time": "02:00",
-        "iso": "2026-11-28T18:00:00Z",
-        "result": {
-          "label": "杆位",
-          "name": "拉塞尔",
-          "time": ""
-        }
+        "date": "12.05",
+        "weekday": "周六",
+        "time": "22:00",
+        "iso": "2026-12-05T14:00:00Z"
       },
       {
         "key": "race",
         "label": "正赛",
-        "date": "11.30",
-        "weekday": "周一",
-        "time": "00:00",
-        "iso": "2026-11-29T16:00:00Z"
+        "date": "12.06",
+        "weekday": "周日",
+        "time": "21:00",
+        "iso": "2026-12-06T13:00:00Z"
       }
     ],
     "track": {
-      "length": 5.419,
-      "laps": 57,
+      "length": 5.281,
+      "laps": 58,
       "turns": 16,
       "altitude": null,
       "record": null
@@ -730,9 +710,25 @@
       "gp": "卡塔尔",
       "en": "Qatar Grand Prix",
       "date": "11.29",
-      "winner": null,
-      "team": null,
-      "podium": [],
+      "winner": "安东内利",
+      "team": "梅赛德斯",
+      "podium": [
+        {
+          "name": "安东内利",
+          "team": "梅赛德斯",
+          "time": "1:23:58.209"
+        },
+        {
+          "name": "拉塞尔",
+          "team": "梅赛德斯",
+          "time": "+31.476"
+        },
+        {
+          "name": "皮亚斯特里",
+          "team": "迈凯伦",
+          "time": "+33.017"
+        }
+      ],
       "note": "",
       "circuitId": "losail",
       "circuit": "卢赛尔国际赛车场",
@@ -755,58 +751,58 @@
     }
   ],
   "lastRace": {
-    "round": 21,
-    "gp": "拉斯维加斯",
-    "nameEn": "Las Vegas Grand Prix",
-    "date": "11.22",
-    "circuitId": "vegas",
-    "circuit": "拉斯维加斯街道赛道",
+    "round": 22,
+    "gp": "卡塔尔",
+    "nameEn": "Qatar Grand Prix",
+    "date": "11.29",
+    "circuitId": "losail",
+    "circuit": "卢赛尔国际赛车场",
     "winner": {
-      "name": "维斯塔潘",
-      "team": "红牛",
-      "color": "#3671c6",
-      "grid": 1,
-      "fromPole": true
+      "name": "安东内利",
+      "team": "梅赛德斯",
+      "color": "#27f4d2",
+      "grid": 2,
+      "fromPole": false
     },
     "runnerUp": {
-      "name": "诺里斯",
-      "team": "迈凯伦"
+      "name": "拉塞尔",
+      "team": "梅赛德斯"
     },
-    "gapToSecond": 0.639,
+    "gapToSecond": 31.476,
     "fastestLap": {
-      "name": "劳森",
-      "team": "Racing Bulls",
-      "lap": 50,
-      "time": "1:35.591"
+      "name": "安东内利",
+      "team": "梅赛德斯",
+      "lap": 37,
+      "time": "1:25.407"
     },
     "dnf": [
+      {
+        "name": "阿隆索",
+        "team": "阿斯顿·马丁",
+        "reason": "Retired"
+      },
+      {
+        "name": "斯特罗尔",
+        "team": "阿斯顿·马丁",
+        "reason": "Retired"
+      },
       {
         "name": "林德布拉德",
         "team": "Racing Bulls",
         "reason": "Retired"
-      },
-      {
-        "name": "佩雷兹",
-        "team": "凯迪拉克",
-        "reason": "Retired"
-      },
-      {
-        "name": "阿尔本",
-        "team": "威廉姆斯",
-        "reason": "Did not start"
       }
     ],
     "biggestGain": {
-      "name": "皮亚斯特里",
-      "team": "迈凯伦",
-      "from": 17,
-      "to": 3,
-      "delta": 14
+      "name": "佩雷兹",
+      "team": "凯迪拉克",
+      "from": 22,
+      "to": 18,
+      "delta": 4
     },
     "pole": {
-      "name": "安东内利",
+      "name": "拉塞尔",
       "team": "梅赛德斯",
-      "time": "1:33.893"
+      "time": ""
     },
     "sprint": null
   },
@@ -817,39 +813,39 @@
         "name": "安东内利",
         "team": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 402,
-        "wins": 9
+        "points": 427,
+        "wins": 10
       },
       {
         "pos": 2,
         "name": "维斯塔潘",
         "team": "红牛",
         "color": "#3671c6",
-        "points": 304,
+        "points": 316,
         "wins": 4
       },
       {
         "pos": 3,
-        "name": "汉密尔顿",
-        "team": "法拉利",
-        "color": "#e8002d",
-        "points": 267,
-        "wins": 1
-      },
-      {
-        "pos": 4,
         "name": "拉塞尔",
         "team": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 264,
+        "points": 282,
         "wins": 3
+      },
+      {
+        "pos": 4,
+        "name": "汉密尔顿",
+        "team": "法拉利",
+        "color": "#e8002d",
+        "points": 275,
+        "wins": 1
       },
       {
         "pos": 5,
         "name": "诺里斯",
         "team": "迈凯伦",
         "color": "#ff8000",
-        "points": 264,
+        "points": 274,
         "wins": 3
       },
       {
@@ -857,7 +853,7 @@
         "name": "勒克莱尔",
         "team": "法拉利",
         "color": "#e8002d",
-        "points": 250,
+        "points": 256,
         "wins": 1
       },
       {
@@ -865,7 +861,7 @@
         "name": "皮亚斯特里",
         "team": "迈凯伦",
         "color": "#ff8000",
-        "points": 167,
+        "points": 182,
         "wins": 0
       },
       {
@@ -873,7 +869,7 @@
         "name": "哈贾尔",
         "team": "红牛",
         "color": "#3671c6",
-        "points": 122,
+        "points": 126,
         "wins": 0
       },
       {
@@ -881,7 +877,7 @@
         "name": "劳森",
         "team": "Racing Bulls",
         "color": "#6692ff",
-        "points": 89,
+        "points": 91,
         "wins": 0
       },
       {
@@ -921,7 +917,7 @@
         "name": "博托莱托",
         "team": "奥迪",
         "color": "#f50537",
-        "points": 14,
+        "points": 15,
         "wins": 0
       },
       {
@@ -1018,31 +1014,31 @@
         "pos": 1,
         "name": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 666
+        "points": 709
       },
       {
         "pos": 2,
         "name": "法拉利",
         "color": "#e8002d",
-        "points": 517
+        "points": 531
       },
       {
         "pos": 3,
         "name": "红牛",
         "color": "#3671c6",
-        "points": 440
+        "points": 456
       },
       {
         "pos": 4,
         "name": "迈凯伦",
         "color": "#ff8000",
-        "points": 431
+        "points": 456
       },
       {
         "pos": 5,
         "name": "Racing Bulls",
         "color": "#6692ff",
-        "points": 114
+        "points": 116
       },
       {
         "pos": 6,
@@ -1060,7 +1056,7 @@
         "pos": 8,
         "name": "奥迪",
         "color": "#f50537",
-        "points": 28
+        "points": 29
       },
       {
         "pos": 9,
@@ -1089,88 +1085,88 @@
   },
   "news": [
     {
-      "title": "Our final Qatar Grand Prix betting predictions",
-      "url": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+      "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+      "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
       "source": "Formula 1",
-      "excerpt": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix.",
+      "excerpt": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
       "publishedAt": null
     },
     {
-      "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "url": "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen a",
-      "publishedAt": "2026-11-29T12:33:35.000Z"
+      "excerpt": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell conve",
+      "publishedAt": "2026-11-29T20:51:09.000Z"
     },
     {
-      "title": "Our Qatar GP Bet Builder as Russell starts on pole",
-      "url": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+      "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
       "source": "Formula 1",
-      "excerpt": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections.",
+      "excerpt": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
       "publishedAt": null
     },
     {
-      "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-      "url": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
+      "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drive",
-      "publishedAt": "2026-11-29T11:26:12.000Z"
+      "excerpt": "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International C",
+      "publishedAt": "2026-11-29T20:16:07.000Z"
     },
     {
-      "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
-      "url": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "George Russell admits he needs to turn his Qatar Grand Prix pole position into victory to build momentum, after some “pretty rubbish” race performances at the end of this Formula 1",
-      "publishedAt": "2026-11-29T10:48:42.000Z"
-    },
-    {
-      "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+      "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
       "source": "Formula 1",
-      "excerpt": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix.",
+      "excerpt": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
       "publishedAt": null
+    },
+    {
+      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
+      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circ",
+      "publishedAt": "2026-11-29T19:56:07.000Z"
     }
   ],
   "quotes": [
     {
       "platform": "虎扑",
-      "date": "11.30",
-      "text": "维斯塔潘夺冠，迈凯伦的安全车决策又被拿出来讨论。",
-      "url": "https://bbs.hupu.com/636044524.html"
+      "date": "12.09",
+      "text": "角田代表红牛最后一战，和维斯塔潘互相交换头盔。",
+      "url": "https://bbs.hupu.com/636234343.html"
     },
     {
       "platform": "虎扑",
-      "date": "11.30",
-      "text": "皮亚斯特里冲线后在 TR 里只说：无言以对。",
-      "url": "https://bbs.hupu.com/636046761.html"
+      "date": "12.08",
+      "text": "诺里斯加冕年度冠军，红牛也发文祝贺。",
+      "url": "https://bbs.hupu.com/636206579.html"
     },
     {
       "platform": "虎扑",
-      "date": "11.30",
-      "text": "很久没在收官战看到多车手争冠了，今年终于又等到了。",
-      "url": "https://bbs.hupu.com/636046841.html"
+      "date": "12.09",
+      "text": "维斯塔潘：对这个赛季没有遗憾，现在的感受甚至好过去年。",
+      "url": "https://bbs.hupu.com/636223652.html"
     }
   ],
   "highlights": [
     {
       "year": "2021",
-      "text": "首届卡塔尔大奖赛，汉密尔顿夺冠。",
-      "url": "https://en.wikipedia.org/wiki/2021_Qatar_Grand_Prix"
+      "text": "维斯塔潘最后一圈超越汉密尔顿，夺得首个世界冠军。",
+      "url": "https://en.wikipedia.org/wiki/2021_Abu_Dhabi_Grand_Prix"
     },
     {
-      "year": "2023",
-      "text": "维斯塔潘在冲刺赛锁定第三个世界冠军。",
-      "url": "https://en.wikipedia.org/wiki/2023_Qatar_Grand_Prix"
+      "year": "2016",
+      "text": "罗斯伯格以第 2 名完赛加冕，随后宣布退役。",
+      "url": "https://en.wikipedia.org/wiki/2016_Abu_Dhabi_Grand_Prix"
     },
     {
-      "year": "2024",
-      "text": "维斯塔潘夺冠，迈凯伦在卢赛尔锁定车队总冠军。",
-      "url": "https://en.wikipedia.org/wiki/2024_Qatar_Grand_Prix"
+      "year": "2010",
+      "text": "维特尔夺冠，成为当时最年轻的世界冠军。",
+      "url": "https://en.wikipedia.org/wiki/2010_Abu_Dhabi_Grand_Prix"
     },
     {
       "year": "2021",
-      "text": "卢赛尔首秀，高速弯对轮胎提出考验。",
-      "url": "https://en.wikipedia.org/wiki/2021_Qatar_Grand_Prix"
+      "text": "安全车重启的争议，让这场比赛成为近年最被讨论的收官战。",
+      "url": "https://en.wikipedia.org/wiki/2021_Abu_Dhabi_Grand_Prix"
     }
   ]
 }
