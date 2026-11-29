@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-11-28T23:03:57.149Z",
+    "generatedAt": "2026-11-29T03:50:41.123Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -70,7 +70,12 @@
         "date": "11.29",
         "weekday": "周日",
         "time": "02:00",
-        "iso": "2026-11-28T18:00:00Z"
+        "iso": "2026-11-28T18:00:00Z",
+        "result": {
+          "label": "杆位",
+          "name": "拉塞尔",
+          "time": ""
+        }
       },
       {
         "key": "race",
@@ -1091,11 +1096,11 @@
       "publishedAt": null
     },
     {
-      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
-      "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "“A bit of a message” – McLaren’s theory on Mercedes’ frightening pace in Qatar",
+      "url": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified s",
-      "publishedAt": "2026-11-28T21:54:18.000Z"
+      "excerpt": "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the ext",
+      "publishedAt": "2026-11-29T01:50:51.000Z"
     },
     {
       "title": "What To Watch For in the Qatar Grand Prix",
@@ -1105,11 +1110,11 @@
       "publishedAt": null
     },
     {
-      "title": "F1 2026 qualifying head-to-head: Qatar GP",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+      "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying resul",
-      "publishedAt": "2026-11-28T21:36:44.000Z"
+      "excerpt": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified s",
+      "publishedAt": "2026-11-28T21:54:18.000Z"
     },
     {
       "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
@@ -1119,11 +1124,11 @@
       "publishedAt": null
     },
     {
-      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
-      "url": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "F1 2026 qualifying head-to-head: Qatar GP",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "FIA president Mohammed Ben Sulayem has come under fire after he was spotted asking Mercedes' George Russell and McLaren's Lando Norris whether Qatar was more dangerous to visit tha",
-      "publishedAt": "2026-11-28T21:17:39.000Z"
+      "excerpt": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying resul",
+      "publishedAt": "2026-11-28T21:36:44.000Z"
     }
   ],
   "quotes": [
