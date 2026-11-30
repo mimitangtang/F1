@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-11-29T21:01:27.457Z",
+    "generatedAt": "2026-11-30T02:48:15.884Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1085,46 +1085,46 @@
   },
   "news": [
     {
+      "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
+      "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on poin",
+      "publishedAt": "2026-11-29T21:03:27.000Z"
+    },
+    {
+      "title": "All the key moments from the 2026 Qatar Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
+      "source": "Formula 1",
+      "excerpt": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix.",
+      "publishedAt": null
+    },
+    {
+      "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
+      "url": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-yea",
+      "publishedAt": "2026-11-29T23:31:08.000Z"
+    },
+    {
+      "title": "What the teams said – Race day in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
+      "source": "Formula 1",
+      "excerpt": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
+      "publishedAt": null
+    },
+    {
+      "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Ha",
+      "publishedAt": "2026-11-29T22:10:28.000Z"
+    },
+    {
       "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
       "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
       "source": "Formula 1",
       "excerpt": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
       "publishedAt": null
-    },
-    {
-      "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell conve",
-      "publishedAt": "2026-11-29T20:51:09.000Z"
-    },
-    {
-      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
-      "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
-      "source": "Formula 1",
-      "excerpt": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
-      "publishedAt": null
-    },
-    {
-      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
-      "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Max Verstappen managed to secure fourth in Formula 1's Qatar Grand Prix, but revealed that he had been carrying significant damage throughout the race at the Lusail International C",
-      "publishedAt": "2026-11-29T20:16:07.000Z"
-    },
-    {
-      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
-      "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
-      "source": "Formula 1",
-      "excerpt": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
-      "publishedAt": null
-    },
-    {
-      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
-      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circ",
-      "publishedAt": "2026-11-29T19:56:07.000Z"
     }
   ],
   "quotes": [
