@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-04T09:51:08.639Z",
+    "generatedAt": "2026-12-04T18:31:45.973Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -31,7 +31,12 @@
         "date": "12.04",
         "weekday": "周五",
         "time": "17:30",
-        "iso": "2026-12-04T09:30:00Z"
+        "iso": "2026-12-04T09:30:00Z",
+        "result": {
+          "label": "最快",
+          "name": "维斯塔潘",
+          "time": "1:26.381"
+        }
       },
       {
         "key": "SecondPractice",
@@ -39,7 +44,12 @@
         "date": "12.04",
         "weekday": "周五",
         "time": "21:00",
-        "iso": "2026-12-04T13:00:00Z"
+        "iso": "2026-12-04T13:00:00Z",
+        "result": {
+          "label": "最快",
+          "name": "诺里斯",
+          "time": "1:25.178"
+        }
       },
       {
         "key": "ThirdPractice",
@@ -1085,46 +1095,46 @@
   },
   "news": [
     {
-      "title": "LIVE COVERAGE: First practice in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
+      "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
+      "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
       "source": "Formula 1",
-      "excerpt": "Live coverage of Friday's first practice session for the 2026 Abu Dhabi Grand Prix.",
+      "excerpt": "Team Principal Alan Permane has shared details about the problems Racing Bulls endured throughout FP1 and FP2 in Abu Dhabi.",
       "publishedAt": null
     },
     {
-      "title": "Why P7 matters to Haas and Audi",
-      "url": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0",
+      "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
+      "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "In an otherwise uneventful Formula 1 practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team ra",
+      "publishedAt": "2026-12-04T16:43:31.000Z"
+    },
+    {
+      "title": "What the teams said – Friday in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
       "source": "Formula 1",
-      "excerpt": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings.",
+      "excerpt": "The drivers and teams report back on all the action from the final Friday of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
       "publishedAt": null
     },
     {
-      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-      "url": "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "url": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "With its pomp and oval-stye overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi round",
-      "publishedAt": "2026-12-04T09:26:30.000Z"
+      "excerpt": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the const",
+      "publishedAt": "2026-12-04T16:12:42.000Z"
     },
     {
-      "title": "George Russell tests his fiancée's patience with Abu Dhabi \"impulse purchase\"",
-      "url": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "George Russell has described 2026 as a torrid season, and he arrives at Yas Marina third in the drivers' championship while Mercedes team-mate Kimi Antonelli celebrates the title. ",
-      "publishedAt": "2026-12-04T09:09:47.000Z"
-    },
-    {
-      "title": "All the stories that got the Abu Dhabi paddock talking",
-      "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
+      "title": "Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
+      "url": "https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt",
       "source": "Formula 1",
-      "excerpt": "Formula 1 drivers and teams regrouped at the Yas Marina Circuit on Thursday ahead of this weekend’s Abu Dhabi Grand Prix – the 23rd and final stop on the 2026 calendar. As always, ",
+      "excerpt": "F1.com takes a closer look at the data after Friday's track action at the Abu Dhabi Grand Prix.",
       "publishedAt": null
     },
     {
-      "title": "Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout",
-      "url": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Before Mercedes turned Formula 1’s turbo-hybrid era into a private two-man duel, Nico Rosberg and Lewis Hamilton were teenage karting best friends who holidayed together and shared",
-      "publishedAt": "2026-12-04T09:34:19.000Z"
+      "title": "Hamilton reflects on difficult day for Ferrari in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
+      "source": "Formula 1",
+      "excerpt": "Lewis Hamilton reflected on a difficult Friday for Ferrari in Abu Dhabi as the team looks to find more performance ahead of Saturday’s Qualifying.",
+      "publishedAt": null
     }
   ],
   "quotes": [
