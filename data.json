@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-03T18:56:25.237Z",
+    "generatedAt": "2026-12-04T09:51:08.639Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1085,6 +1085,34 @@
   },
   "news": [
     {
+      "title": "LIVE COVERAGE: First practice in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
+      "source": "Formula 1",
+      "excerpt": "Live coverage of Friday's first practice session for the 2026 Abu Dhabi Grand Prix.",
+      "publishedAt": null
+    },
+    {
+      "title": "Why P7 matters to Haas and Audi",
+      "url": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0",
+      "source": "Formula 1",
+      "excerpt": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings.",
+      "publishedAt": null
+    },
+    {
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "url": "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "With its pomp and oval-stye overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi round",
+      "publishedAt": "2026-12-04T09:26:30.000Z"
+    },
+    {
+      "title": "George Russell tests his fiancée's patience with Abu Dhabi \"impulse purchase\"",
+      "url": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "George Russell has described 2026 as a torrid season, and he arrives at Yas Marina third in the drivers' championship while Mercedes team-mate Kimi Antonelli celebrates the title. ",
+      "publishedAt": "2026-12-04T09:09:47.000Z"
+    },
+    {
       "title": "All the stories that got the Abu Dhabi paddock talking",
       "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
       "source": "Formula 1",
@@ -1092,39 +1120,11 @@
       "publishedAt": null
     },
     {
-      "title": "Russell ‘can’t wait for this year to be over’",
-      "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
-      "source": "Formula 1",
-      "excerpt": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver.",
-      "publishedAt": null
-    },
-    {
-      "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
-      "source": "Formula 1",
-      "excerpt": "After picking up damage last time out in Qatar, Isack Hadjar is hopeful for what he and Red Bull can achieve at this weekend's Abu Dhabi Grand Prix.",
-      "publishedAt": null
-    },
-    {
-      "title": "The state of play in F2 as title-deciding weekend awaits",
-      "url": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
-      "source": "Formula 1",
-      "excerpt": "Find out all you need to know about the close battle between Alexander Dunne and Nikola Tsolov for the Formula 2 crown.",
-      "publishedAt": null
-    },
-    {
-      "title": "\"I hate batteries\" – Why Lando Norris doesn't even need the simulator to know F1 2027 will be better",
-      "url": "https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout",
+      "url": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes ",
-      "publishedAt": "2026-12-03T16:27:18.000Z"
-    },
-    {
-      "title": "Inside the F1 drivers' end-of-season dinner",
-      "url": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
-      "source": "Formula 1",
-      "excerpt": "From seating plans to who gets the bill, take a deep dive into why this annual tradition started and what the Formula 1 drivers discuss round the table.",
-      "publishedAt": null
+      "excerpt": "Before Mercedes turned Formula 1’s turbo-hybrid era into a private two-man duel, Nico Rosberg and Lewis Hamilton were teenage karting best friends who holidayed together and shared",
+      "publishedAt": "2026-12-04T09:34:19.000Z"
     }
   ],
   "quotes": [
