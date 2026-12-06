@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-05T18:17:30.125Z",
+    "generatedAt": "2026-12-06T00:20:40.230Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -70,7 +70,12 @@
         "date": "12.05",
         "weekday": "周六",
         "time": "22:00",
-        "iso": "2026-12-05T14:00:00Z"
+        "iso": "2026-12-05T14:00:00Z",
+        "result": {
+          "label": "杆位",
+          "name": "哈贾尔",
+          "time": "1:23.956"
+        }
       },
       {
         "key": "race",
@@ -1100,10 +1105,17 @@
   },
   "news": [
     {
-      "title": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
-      "url": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
+      "title": "Our final Abu Dhabi Grand Prix betting predictions",
+      "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
       "source": "Formula 1",
-      "excerpt": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2.",
+      "excerpt": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
+      "publishedAt": null
+    },
+    {
+      "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
+      "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
+      "source": "Formula 1",
+      "excerpt": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
       "publishedAt": null
     },
     {
@@ -1114,10 +1126,10 @@
       "publishedAt": "2026-12-05T18:00:04.000Z"
     },
     {
-      "title": "What To Watch For in the Abu Dhabi Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
+      "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
+      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
       "source": "Formula 1",
-      "excerpt": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
+      "excerpt": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
       "publishedAt": null
     },
     {
@@ -1128,18 +1140,11 @@
       "publishedAt": "2026-12-05T17:57:25.000Z"
     },
     {
-      "title": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-      "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
+      "title": "What the teams said – Qualifying in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
       "source": "Formula 1",
-      "excerpt": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively.",
+      "excerpt": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
       "publishedAt": null
-    },
-    {
-      "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
-      "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was ",
-      "publishedAt": "2026-12-05T17:11:35.000Z"
     }
   ],
   "quotes": [
