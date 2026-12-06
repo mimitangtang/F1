@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-06T16:40:52.629Z",
+    "generatedAt": "2026-12-06T22:59:50.942Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -11,8 +11,8 @@
   },
   "season": {
     "rounds": 23,
-    "completed": 22,
-    "remaining": 1,
+    "completed": 23,
+    "remaining": 0,
     "nextRound": 23
   },
   "nextRace": {
@@ -760,9 +760,25 @@
       "gp": "阿布扎比",
       "en": "Abu Dhabi Grand Prix",
       "date": "12.06",
-      "winner": null,
-      "team": null,
-      "podium": [],
+      "winner": "维斯塔潘",
+      "team": "红牛",
+      "podium": [
+        {
+          "name": "维斯塔潘",
+          "team": "红牛",
+          "time": "1:27:36.635"
+        },
+        {
+          "name": "皮亚斯特里",
+          "team": "迈凯伦",
+          "time": "+1.672"
+        },
+        {
+          "name": "安东内利",
+          "team": "梅赛德斯",
+          "time": "+2.315"
+        }
+      ],
       "note": "",
       "circuitId": "yas_marina",
       "circuit": "亚斯码头赛道",
@@ -771,39 +787,39 @@
     }
   ],
   "lastRace": {
-    "round": 22,
-    "gp": "卡塔尔",
-    "nameEn": "Qatar Grand Prix",
-    "date": "11.29",
-    "circuitId": "losail",
-    "circuit": "卢赛尔国际赛车场",
+    "round": 23,
+    "gp": "阿布扎比",
+    "nameEn": "Abu Dhabi Grand Prix",
+    "date": "12.06",
+    "circuitId": "yas_marina",
+    "circuit": "亚斯码头赛道",
     "winner": {
-      "name": "安东内利",
-      "team": "梅赛德斯",
-      "color": "#27f4d2",
-      "grid": 2,
+      "name": "维斯塔潘",
+      "team": "红牛",
+      "color": "#3671c6",
+      "grid": 4,
       "fromPole": false
     },
     "runnerUp": {
-      "name": "拉塞尔",
-      "team": "梅赛德斯"
+      "name": "皮亚斯特里",
+      "team": "迈凯伦"
     },
-    "gapToSecond": 31.476,
+    "gapToSecond": 1.672,
     "fastestLap": {
-      "name": "安东内利",
-      "team": "梅赛德斯",
-      "lap": 37,
-      "time": "1:25.407"
+      "name": "维斯塔潘",
+      "team": "红牛",
+      "lap": 36,
+      "time": "1:27.335"
     },
     "dnf": [
       {
-        "name": "阿隆索",
-        "team": "阿斯顿·马丁",
+        "name": "博托莱托",
+        "team": "奥迪",
         "reason": "Retired"
       },
       {
-        "name": "斯特罗尔",
-        "team": "阿斯顿·马丁",
+        "name": "博塔斯",
+        "team": "凯迪拉克",
         "reason": "Retired"
       },
       {
@@ -813,16 +829,16 @@
       }
     ],
     "biggestGain": {
-      "name": "佩雷兹",
-      "team": "凯迪拉克",
-      "from": 22,
-      "to": 18,
+      "name": "贝尔曼",
+      "team": "哈斯",
+      "from": 14,
+      "to": 10,
       "delta": 4
     },
     "pole": {
-      "name": "拉塞尔",
-      "team": "梅赛德斯",
-      "time": ""
+      "name": "哈贾尔",
+      "team": "红牛",
+      "time": "1:23.956"
     },
     "sprint": null
   },
@@ -833,7 +849,7 @@
         "name": "安东内利",
         "team": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 427,
+        "points": 442,
         "wins": 10
       },
       {
@@ -841,39 +857,39 @@
         "name": "维斯塔潘",
         "team": "红牛",
         "color": "#3671c6",
-        "points": 316,
-        "wins": 4
+        "points": 341,
+        "wins": 5
       },
       {
         "pos": 3,
         "name": "拉塞尔",
         "team": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 282,
+        "points": 292,
         "wins": 3
       },
       {
         "pos": 4,
-        "name": "汉密尔顿",
-        "team": "法拉利",
-        "color": "#e8002d",
-        "points": 275,
-        "wins": 1
-      },
-      {
-        "pos": 5,
         "name": "诺里斯",
         "team": "迈凯伦",
         "color": "#ff8000",
-        "points": 274,
+        "points": 286,
         "wins": 3
+      },
+      {
+        "pos": 5,
+        "name": "汉密尔顿",
+        "team": "法拉利",
+        "color": "#e8002d",
+        "points": 283,
+        "wins": 1
       },
       {
         "pos": 6,
         "name": "勒克莱尔",
         "team": "法拉利",
         "color": "#e8002d",
-        "points": 256,
+        "points": 262,
         "wins": 1
       },
       {
@@ -881,7 +897,7 @@
         "name": "皮亚斯特里",
         "team": "迈凯伦",
         "color": "#ff8000",
-        "points": 182,
+        "points": 200,
         "wins": 0
       },
       {
@@ -889,7 +905,7 @@
         "name": "哈贾尔",
         "team": "红牛",
         "color": "#3671c6",
-        "points": 126,
+        "points": 130,
         "wins": 0
       },
       {
@@ -905,7 +921,7 @@
         "name": "加斯利",
         "team": "Alpine",
         "color": "#ff87bc",
-        "points": 52,
+        "points": 54,
         "wins": 0
       },
       {
@@ -929,7 +945,7 @@
         "name": "贝尔曼",
         "team": "哈斯",
         "color": "#b6babd",
-        "points": 23,
+        "points": 24,
         "wins": 0
       },
       {
@@ -1034,25 +1050,25 @@
         "pos": 1,
         "name": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 709
+        "points": 734
       },
       {
         "pos": 2,
         "name": "法拉利",
         "color": "#e8002d",
-        "points": 531
+        "points": 545
       },
       {
         "pos": 3,
-        "name": "红牛",
-        "color": "#3671c6",
-        "points": 456
+        "name": "迈凯伦",
+        "color": "#ff8000",
+        "points": 486
       },
       {
         "pos": 4,
-        "name": "迈凯伦",
-        "color": "#ff8000",
-        "points": 456
+        "name": "红牛",
+        "color": "#3671c6",
+        "points": 485
       },
       {
         "pos": 5,
@@ -1064,13 +1080,13 @@
         "pos": 6,
         "name": "Alpine",
         "color": "#ff87bc",
-        "points": 87
+        "points": 89
       },
       {
         "pos": 7,
         "name": "哈斯",
         "color": "#b6babd",
-        "points": 31
+        "points": 32
       },
       {
         "pos": 8,
@@ -1105,46 +1121,46 @@
   },
   "news": [
     {
-      "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
-      "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
+      "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
+      "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
       "source": "Formula 1",
-      "excerpt": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
+      "excerpt": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
       "publishedAt": null
     },
     {
-      "title": "Kim Kardashian gets behind wheel of Lewis Hamilton's Ferrari ahead of Abu Dhabi GP",
-      "url": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Reality television star and Lewis Hamilton's partner Kim Kardashian had the privilege of sitting in the seven-time Formula 1 champion's Ferrari ahead of the season-ending Abu Dhabi",
-      "publishedAt": "2026-12-06T16:30:04.000Z"
+      "excerpt": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’",
+      "publishedAt": "2026-12-06T20:23:19.000Z"
     },
     {
-      "title": "Piastri shares mixed emotions after losing Abu Dhabi win",
-      "url": "https://www.formula1.com/en/latest/article/i-wish-it-ended-two-laps-earlier-piastri-shares-mixed-emotions-after-losing-abu-dhabi-win.1Zg0ubselQX71dgHzxpc4w",
+      "title": "McLaren 'disagrees with the decision' – Stella on penalty",
+      "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
       "source": "Formula 1",
-      "excerpt": "Oscar Piastri has reflected on his Abu Dhabi Grand Prix performance after he lost out on victory thanks to a late overtake by Red Bull’s Max Verstappen.",
+      "excerpt": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren thir",
       "publishedAt": null
     },
     {
-      "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
-      "url": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix. When",
-      "publishedAt": "2026-12-06T16:21:37.000Z"
-    },
-    {
-      "title": "Verstappen on why Abu Dhabi win brought ‘a lot of emotions’",
-      "url": "https://www.formula1.com/en/latest/article/im-incredibly-proud-of-that-verstappen-explains-why-abu-dhabi-win-brought-a-lot-of-emotions.2fxSkTkTU6U3PqD3TFNntx",
+      "title": "What Abu Dhabi tells us about 2027 team odds",
+      "url": "https://www.formula1.com/en/latest/article/what-the-abu-dhabi-grand-prix-tells-us-about-the-2027-constructors-championship-odds.3AdSB2XCgHzVnTFWlhID1Z",
       "source": "Formula 1",
-      "excerpt": "Max Verstappen rounded out the 2026 season with victory at the Abu Dhabi Grand Prix, a result that meant a lot to the Red Bull driver.",
+      "excerpt": "Now the 2026 season is finished, bettors are already asking questions about what they can expect from the team battle next season.",
       "publishedAt": null
     },
     {
-      "title": "George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues",
-      "url": "https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Lando Norris found an unexpected ally ahead of his trip to the Abu Dhabi stewards’ room: the driver he fought tooth and nail to the chequered flag. Crossing the line fourth behind ",
-      "publishedAt": "2026-12-06T16:12:39.000Z"
+      "excerpt": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race",
+      "publishedAt": "2026-12-06T19:04:46.000Z"
+    },
+    {
+      "title": "What the teams said – Race day in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
+      "source": "Formula 1",
+      "excerpt": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
+      "publishedAt": null
     }
   ],
   "quotes": [
