@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-06T22:59:50.942Z",
+    "generatedAt": "2026-12-07T04:03:52.868Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -865,7 +865,7 @@
         "name": "拉塞尔",
         "team": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 292,
+        "points": 294,
         "wins": 3
       },
       {
@@ -873,7 +873,7 @@
         "name": "诺里斯",
         "team": "迈凯伦",
         "color": "#ff8000",
-        "points": 286,
+        "points": 284,
         "wins": 3
       },
       {
@@ -1050,7 +1050,7 @@
         "pos": 1,
         "name": "梅赛德斯",
         "color": "#27f4d2",
-        "points": 734
+        "points": 736
       },
       {
         "pos": 2,
@@ -1060,15 +1060,15 @@
       },
       {
         "pos": 3,
-        "name": "迈凯伦",
-        "color": "#ff8000",
-        "points": 486
-      },
-      {
-        "pos": 4,
         "name": "红牛",
         "color": "#3671c6",
         "points": 485
+      },
+      {
+        "pos": 4,
+        "name": "迈凯伦",
+        "color": "#ff8000",
+        "points": 484
       },
       {
         "pos": 5,
@@ -1128,18 +1128,18 @@
       "publishedAt": null
     },
     {
-      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’",
-      "publishedAt": "2026-12-06T20:23:19.000Z"
-    },
-    {
       "title": "McLaren 'disagrees with the decision' – Stella on penalty",
       "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
       "source": "Formula 1",
       "excerpt": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren thir",
       "publishedAt": null
+    },
+    {
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’",
+      "publishedAt": "2026-12-06T20:23:19.000Z"
     },
     {
       "title": "What Abu Dhabi tells us about 2027 team odds",
@@ -1149,18 +1149,18 @@
       "publishedAt": null
     },
     {
-      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race",
-      "publishedAt": "2026-12-06T19:04:46.000Z"
-    },
-    {
       "title": "What the teams said – Race day in Abu Dhabi",
       "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
       "source": "Formula 1",
       "excerpt": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
       "publishedAt": null
+    },
+    {
+      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race",
+      "publishedAt": "2026-12-06T19:04:46.000Z"
     }
   ],
   "quotes": [
