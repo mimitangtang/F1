@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-07T15:53:24.175Z",
+    "generatedAt": "2026-12-08T04:42:22.221Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,27 @@
   },
   "news": [
     {
+      "title": "Gasly keen to make ‘big jump forward’ with Alpine",
+      "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+      "source": "Formula 1",
+      "excerpt": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called ",
+      "publishedAt": null
+    },
+    {
+      "title": "4 Winners and 5 Losers from Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
+      "source": "Formula 1",
+      "excerpt": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+      "publishedAt": null
+    },
+    {
+      "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
+      "url": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer believes McLaren's handling of its two drivers in the Abu Dhabi Grand Prix denied Oscar Piastri a victory that was within his",
+      "publishedAt": "2026-12-07T17:30:14.000Z"
+    },
+    {
       "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
       "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
       "source": "Formula 1",
@@ -1128,39 +1149,18 @@
       "publishedAt": null
     },
     {
+      "title": "Who is driving in F1's post-season Abu Dhabi test?",
+      "url": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test. It will take place at the Yas Marina Ci",
+      "publishedAt": "2026-12-07T17:00:19.000Z"
+    },
+    {
       "title": "Komatsu praises Haas for beating Audi to teams’ P7",
       "url": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
       "source": "Formula 1",
       "excerpt": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi.",
       "publishedAt": null
-    },
-    {
-      "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
-      "url": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "For Lewis Hamilton, Ferrari's team tactics at the Abu Dhabi Grand Prix where he ultimately came out on top to finish 1.2 seconds ahead of Charles Leclerc in sixth, were \"a good exp",
-      "publishedAt": "2026-12-07T14:31:19.000Z"
-    },
-    {
-      "title": "'One that got away' – Mercedes reflect on Abu Dhabi GP",
-      "url": "https://www.formula1.com/en/latest/article/one-that-got-away-mercedes-reflect-on-missing-out-on-victory-in-abu-dhabi-grand-prix.MFcIS1ua9SmysbrD63h5W",
-      "source": "Formula 1",
-      "excerpt": "Mercedes have reflected on missing out on victory in the Abu Dhabi Grand Prix, with Kimi Antonelli only able to finish third at the season finale.",
-      "publishedAt": null
-    },
-    {
-      "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
-      "url": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "McLaren Racing CEO Zak Brown has released a statement following Lando Norris's Abu Dhabi Grand Prix penalty, which dropped the Woking outfit to fourth in the Formula 1 constructors",
-      "publishedAt": "2026-12-07T12:25:34.000Z"
-    },
-    {
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "url": "https://www.motorsport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881234/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender come 2030. The German marque made ",
-      "publishedAt": "2026-12-07T15:00:34.000Z"
     }
   ],
   "quotes": [
