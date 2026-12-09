@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-09T01:58:05.739Z",
+    "generatedAt": "2026-12-09T14:13:31.250Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,10 +1121,31 @@
   },
   "news": [
     {
+      "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
+      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Max Verstappen and Gianpiero Lambiase closed out 11 seasons together with a storybook victory at the 2026 Abu Dhabi Grand Prix, yet minutes before lights out at Yas Marina, Red Bul",
+      "publishedAt": "2026-12-09T11:49:42.000Z"
+    },
+    {
       "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
       "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
       "source": "Formula 1",
       "excerpt": "",
+      "publishedAt": null
+    },
+    {
+      "title": "Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The ",
+      "publishedAt": "2026-12-09T09:55:07.000Z"
+    },
+    {
+      "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
+      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
+      "source": "Formula 1",
+      "excerpt": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engin",
       "publishedAt": null
     },
     {
@@ -1135,32 +1156,11 @@
       "publishedAt": "2026-12-09T00:47:29.000Z"
     },
     {
-      "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
-      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
+      "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
+      "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
       "source": "Formula 1",
-      "excerpt": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engin",
+      "excerpt": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a s",
       "publishedAt": null
-    },
-    {
-      "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
-      "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of ",
-      "publishedAt": "2026-12-09T00:38:20.000Z"
-    },
-    {
-      "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-      "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-      "source": "Formula 1",
-      "excerpt": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
-      "publishedAt": null
-    },
-    {
-      "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
-      "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third pl",
-      "publishedAt": "2026-12-08T20:15:35.000Z"
     }
   ],
   "quotes": [
