@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-10T05:07:50.936Z",
+    "generatedAt": "2026-12-10T21:06:29.732Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,46 +1121,46 @@
   },
   "news": [
     {
-      "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
+      "url": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Oscar Piastri kept his composure in front of the post-race microphones at Yas Marina, but untelevised team radio from Sunday’s Abu Dhabi Grand Prix paints a far tenser picture insi",
-      "publishedAt": "2026-12-10T00:36:29.000Z"
+      "excerpt": "Max Verstappen’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with G",
+      "publishedAt": "2026-12-10T14:30:02.000Z"
     },
     {
-      "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
+      "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Lewis Hamilton kept his post-race media tone measured at Yas Marina, but untelevised team radio from Sunday’s 2026 Abu Dhabi Grand Prix reveals just how sharply Ferrari’s strategy ",
-      "publishedAt": "2026-12-10T00:26:42.000Z"
+      "excerpt": "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned t",
+      "publishedAt": "2026-12-10T13:42:30.000Z"
     },
     {
-      "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-      "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+      "title": "Why Aston Martin turned to Wheatley",
+      "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
       "source": "Formula 1",
-      "excerpt": "",
+      "excerpt": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made ano",
       "publishedAt": null
     },
     {
-      "title": "\"Stop telling me useless shit\": Oscar Piastri's Abu Dhabi radio exchanges revealed",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
+      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "With his second place in last weekend's Abu Dhabi Grand Prix, Oscar Piastri equalled his best result of the 2026 Formula 1 season, having also finished second in Japan. However, ne",
-      "publishedAt": "2026-12-09T23:00:04.000Z"
+      "excerpt": "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactl",
+      "publishedAt": "2026-12-10T19:00:02.000Z"
     },
     {
-      "title": "The 5 drivers who could win the 2027 F1 title",
-      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
+      "title": "Aston Martin announce Wheatley as new Team Principal",
+      "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
       "source": "Formula 1",
-      "excerpt": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
+      "excerpt": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
       "publishedAt": null
     },
     {
-      "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
-      "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
-      "source": "Formula 1",
-      "excerpt": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a s",
-      "publishedAt": null
+      "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
+      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Kimi Antonelli leaves 2026 with Formula 1’s drivers’ championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next year.",
+      "publishedAt": "2026-12-10T16:35:50.000Z"
     }
   ],
   "quotes": [
