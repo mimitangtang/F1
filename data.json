@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-11T10:58:17.763Z",
+    "generatedAt": "2026-12-12T03:56:39.779Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,34 @@
   },
   "news": [
     {
+      "title": "Inside the operation to photograph F1’s season finale",
+      "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+      "source": "Formula 1",
+      "excerpt": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+      "publishedAt": null
+    },
+    {
+      "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
+      "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+      "source": "Formula 1",
+      "excerpt": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
+      "publishedAt": null
+    },
+    {
+      "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+      "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapoli",
+      "publishedAt": "2026-12-11T19:36:56.000Z"
+    },
+    {
+      "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time worl",
+      "publishedAt": "2026-12-11T17:00:02.000Z"
+    },
+    {
       "title": "Norris has been a great Champion – and doubtless will be again",
       "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
       "source": "Formula 1",
@@ -1128,39 +1156,11 @@
       "publishedAt": null
     },
     {
-      "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
-      "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstapp",
-      "publishedAt": "2026-12-11T10:40:16.000Z"
-    },
-    {
-      "title": "V8 power unit framework approved by FIA for 2030",
-      "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-      "source": "Formula 1",
-      "excerpt": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
-      "publishedAt": null
-    },
-    {
-      "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Lewis Hamilton has claimed that Ferrari would have become world champions in the 2026 Formula 1 season if it boasted a power unit like Mercedes. The Silver Arrows secured its ninth",
-      "publishedAt": "2026-12-11T10:33:10.000Z"
-    },
-    {
-      "title": "Why Aston Martin turned to Wheatley",
-      "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
-      "source": "Formula 1",
-      "excerpt": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made ano",
-      "publishedAt": null
-    },
-    {
-      "title": "Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average'",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Most Formula 1 breakthroughs trace back to motorsport dynasties or corporate war chests. Isack Hadjar’s began with a Paris family of four - none of them from racing - willing to be",
-      "publishedAt": "2026-12-11T10:26:20.000Z"
+      "excerpt": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short",
+      "publishedAt": "2026-12-11T16:00:02.000Z"
     }
   ],
   "quotes": [
