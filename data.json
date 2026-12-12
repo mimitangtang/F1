@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-12T03:56:39.779Z",
+    "generatedAt": "2026-12-12T19:10:45.177Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,46 +1121,46 @@
   },
   "news": [
     {
-      "title": "Inside the operation to photograph F1’s season finale",
+      "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+      "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+      "source": "Formula 1",
+      "excerpt": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+      "publishedAt": null
+    },
+    {
+      "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
+      "url": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' champ",
+      "publishedAt": "2026-12-12T17:01:31.000Z"
+    },
+    {
+      "title": "Inside the operation to photograph an F1 season finale",
       "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
       "source": "Formula 1",
       "excerpt": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
       "publishedAt": null
     },
     {
-      "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
-      "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+      "title": "What struck me most about Antonelli just hours after his title win",
+      "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
       "source": "Formula 1",
-      "excerpt": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
+      "excerpt": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
       "publishedAt": null
     },
     {
-      "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
-      "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
+      "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapoli",
-      "publishedAt": "2026-12-11T19:36:56.000Z"
+      "excerpt": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them. On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red B",
+      "publishedAt": "2026-12-12T19:00:04.000Z"
     },
     {
-      "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time worl",
-      "publishedAt": "2026-12-11T17:00:02.000Z"
-    },
-    {
-      "title": "Norris has been a great Champion – and doubtless will be again",
-      "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
-      "source": "Formula 1",
-      "excerpt": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025.",
-      "publishedAt": null
-    },
-    {
-      "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Seven-time Formula 1 champion Lewis Hamilton has explained that his eye-catching entrance at the Italian Grand Prix, behind the wheel of his Ferrari F40, involved only a very short",
-      "publishedAt": "2026-12-11T16:00:02.000Z"
+      "excerpt": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc. The seven-time champion finishe",
+      "publishedAt": "2026-12-12T18:00:05.000Z"
     }
   ],
   "quotes": [
