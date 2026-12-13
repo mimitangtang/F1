@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-12T19:10:45.177Z",
+    "generatedAt": "2026-12-13T23:56:40.198Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1128,18 +1128,32 @@
       "publishedAt": null
     },
     {
-      "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
-      "url": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' champ",
-      "publishedAt": "2026-12-12T17:01:31.000Z"
+      "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+      "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+      "source": "Formula 1",
+      "excerpt": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
+      "publishedAt": null
     },
     {
-      "title": "Inside the operation to photograph an F1 season finale",
-      "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+      "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+      "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston ",
+      "publishedAt": "2026-12-13T19:28:59.000Z"
+    },
+    {
+      "title": "The 5 teams who could win the 2027 F1 title",
+      "url": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
       "source": "Formula 1",
-      "excerpt": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+      "excerpt": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
       "publishedAt": null
+    },
+    {
+      "title": "The story behind F1's world championship trophy",
+      "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ul",
+      "publishedAt": "2026-12-13T16:00:03.000Z"
     },
     {
       "title": "What struck me most about Antonelli just hours after his title win",
@@ -1147,20 +1161,6 @@
       "source": "Formula 1",
       "excerpt": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
       "publishedAt": null
-    },
-    {
-      "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
-      "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them. On Anas Bukhash’s #ABtalks podcast, the 22-year-old Red B",
-      "publishedAt": "2026-12-12T19:00:04.000Z"
-    },
-    {
-      "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
-      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc. The seven-time champion finishe",
-      "publishedAt": "2026-12-12T18:00:05.000Z"
     }
   ],
   "quotes": [
