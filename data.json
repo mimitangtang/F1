@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-13T23:56:40.198Z",
+    "generatedAt": "2026-12-14T11:52:07.887Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,11 +1121,32 @@
   },
   "news": [
     {
-      "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
-      "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+      "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
       "source": "Formula 1",
-      "excerpt": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+      "excerpt": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur.",
       "publishedAt": null
+    },
+    {
+      "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
+      "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation. The ",
+      "publishedAt": "2026-12-14T10:58:43.000Z"
+    },
+    {
+      "title": "Ferrari announce shock resignation of Vasseur as team boss",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+      "source": "Formula 1",
+      "excerpt": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect.",
+      "publishedAt": null
+    },
+    {
+      "title": "Did Fred Vasseur really make Ferrari better than his predecessors?",
+      "url": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "For almost exactly four years, Fred Vasseur was Ferrari’s Formula 1 team principal at Ferrari. On 13 December 2022, the Scuderia named Vasseur as its new team principal, taking ove",
+      "publishedAt": "2026-12-14T10:52:59.000Z"
     },
     {
       "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
@@ -1135,32 +1156,11 @@
       "publishedAt": null
     },
     {
-      "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
-      "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
+      "url": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston ",
-      "publishedAt": "2026-12-13T19:28:59.000Z"
-    },
-    {
-      "title": "The 5 teams who could win the 2027 F1 title",
-      "url": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
-      "source": "Formula 1",
-      "excerpt": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
-      "publishedAt": null
-    },
-    {
-      "title": "The story behind F1's world championship trophy",
-      "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ul",
-      "publishedAt": "2026-12-13T16:00:03.000Z"
-    },
-    {
-      "title": "What struck me most about Antonelli just hours after his title win",
-      "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
-      "source": "Formula 1",
-      "excerpt": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
-      "publishedAt": null
+      "excerpt": "Reality television star and SKIMS co-founder Kim Kardashian has addressed the two talking points of her first Formula 1 weekend: her awkward first encounter with former F1 driver a",
+      "publishedAt": "2026-12-14T10:38:24.000Z"
     }
   ],
   "quotes": [
