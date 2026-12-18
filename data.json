@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-18T15:58:54.139Z",
+    "generatedAt": "2026-12-18T20:19:13.808Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,20 @@
   },
   "news": [
     {
+      "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+      "source": "Formula 1",
+      "excerpt": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate pr",
+      "publishedAt": null
+    },
+    {
+      "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+      "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities s",
+      "publishedAt": "2026-12-18T20:00:02.000Z"
+    },
+    {
       "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
       "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
       "source": "Formula 1",
@@ -1128,11 +1142,11 @@
       "publishedAt": null
     },
     {
-      "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
-      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself. Asked by Jake Humphrey on an eme",
-      "publishedAt": "2026-12-18T15:00:03.000Z"
+      "excerpt": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for ",
+      "publishedAt": "2026-12-18T19:58:50.000Z"
     },
     {
       "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
@@ -1142,25 +1156,11 @@
       "publishedAt": null
     },
     {
-      "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-      "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team principal Fred Vass",
-      "publishedAt": "2026-12-18T14:54:34.000Z"
-    },
-    {
-      "title": "Vasseur issues first reaction after Ferrari resignation",
-      "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
-      "source": "Formula 1",
-      "excerpt": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
-      "publishedAt": null
-    },
-    {
-      "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
-      "url": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Replacing Formula 1’s sharpest pitwall voice is no small ask, yet Max Verstappen has one firm rule for incoming full-time race engineer Tom Hart ahead of 2027: do not try to be Gia",
-      "publishedAt": "2026-12-18T14:00:06.000Z"
+      "excerpt": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1. On Saturday 12 December, the four-time Formula 1 world champion mi",
+      "publishedAt": "2026-12-18T19:00:04.000Z"
     }
   ],
   "quotes": [
