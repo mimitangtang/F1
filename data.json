@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-19T08:50:46.960Z",
+    "generatedAt": "2026-12-19T14:47:28.961Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,20 @@
   },
   "news": [
     {
+      "title": "Whatever happened to these one-time Grand Prix racers?",
+      "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+      "source": "Formula 1",
+      "excerpt": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
+      "publishedAt": null
+    },
+    {
+      "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
+      "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming series of the N",
+      "publishedAt": "2026-12-19T14:30:02.000Z"
+    },
+    {
       "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
       "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
       "source": "Formula 1",
@@ -1128,11 +1142,11 @@
       "publishedAt": null
     },
     {
-      "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
-      "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
+      "url": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities s",
-      "publishedAt": "2026-12-18T20:00:02.000Z"
+      "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first tried it. Speaki",
+      "publishedAt": "2026-12-19T13:30:02.000Z"
     },
     {
       "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
@@ -1142,25 +1156,11 @@
       "publishedAt": null
     },
     {
-      "title": "Cadillac opens factory for F1 2030 V8 engines",
-      "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
+      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engin",
-      "publishedAt": "2026-12-18T19:58:50.000Z"
-    },
-    {
-      "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
-      "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
-      "source": "Formula 1",
-      "excerpt": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worke",
-      "publishedAt": null
-    },
-    {
-      "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1. On Saturday 12 December, the four-time Formula 1 world champion mi",
-      "publishedAt": "2026-12-18T19:00:04.000Z"
+      "excerpt": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value. Speaking to host Jake Humphrey on an emergency ep",
+      "publishedAt": "2026-12-19T13:00:02.000Z"
     }
   ],
   "quotes": [
