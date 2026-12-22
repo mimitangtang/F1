@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-22T00:52:44.947Z",
+    "generatedAt": "2026-12-22T15:09:22.668Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,20 @@
   },
   "news": [
     {
+      "title": "How the pecking order changed throughout 2026",
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+      "source": "Formula 1",
+      "excerpt": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+      "publishedAt": null
+    },
+    {
+      "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
+      "url": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT ",
+      "publishedAt": "2026-12-22T11:41:12.000Z"
+    },
+    {
       "title": "Cadillac’s best and worst moments from 2026",
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
       "source": "Formula 1",
@@ -1128,11 +1142,11 @@
       "publishedAt": null
     },
     {
-      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
-      "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Why Miami was the first sign Piastri needed driving style change",
+      "url": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The Wo",
-      "publishedAt": "2026-12-21T19:00:04.000Z"
+      "excerpt": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the ",
+      "publishedAt": "2026-12-22T09:25:32.000Z"
     },
     {
       "title": "The best special liveries of the 2026 F1 season",
@@ -1142,25 +1156,11 @@
       "publishedAt": null
     },
     {
-      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-      "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+      "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team. The F1 Show’s",
-      "publishedAt": "2026-12-21T18:00:03.000Z"
-    },
-    {
-      "title": "Andy Cowell departs as Aston Martin confirm new addition",
-      "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
-      "source": "Formula 1",
-      "excerpt": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
-      "publishedAt": null
-    },
-    {
-      "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
-      "url": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’ championship. The Faen",
-      "publishedAt": "2026-12-21T17:00:24.000Z"
+      "excerpt": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The Wo",
+      "publishedAt": "2026-12-21T19:00:04.000Z"
     }
   ],
   "quotes": [
