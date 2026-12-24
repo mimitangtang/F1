@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-24T14:29:53.918Z",
+    "generatedAt": "2026-12-24T20:09:34.343Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,20 +1121,6 @@
   },
   "news": [
     {
-      "title": "Why Haas's seventh place tells only half the story of its 2026 season",
-      "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end. Oliver Bearman’s 10th-place finish in Abu Dhabi secured seventh in the constructors’ champio",
-      "publishedAt": "2026-12-24T13:00:03.000Z"
-    },
-    {
-      "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
-      "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi. Speaking alongside Max Verstappen on Red Bu",
-      "publishedAt": "2026-12-24T10:00:01.000Z"
-    },
-    {
       "title": "Audi’s best and worst moments from 2026",
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
       "source": "Formula 1",
@@ -1142,11 +1128,11 @@
       "publishedAt": null
     },
     {
-      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-      "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new team principa",
-      "publishedAt": "2026-12-24T14:00:02.000Z"
+      "excerpt": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph. Footage of ",
+      "publishedAt": "2026-12-24T18:00:03.000Z"
     },
     {
       "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
@@ -1156,11 +1142,25 @@
       "publishedAt": null
     },
     {
-      "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
-      "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
+      "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "source": "Motorsport",
-      "excerpt": "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun Chandhok. The ",
-      "publishedAt": "2026-12-24T13:30:02.000Z"
+      "excerpt": "Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie Collin",
+      "publishedAt": "2026-12-24T17:30:03.000Z"
+    },
+    {
+      "title": "Williams’ best and worst moments from 2026",
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+      "source": "Formula 1",
+      "excerpt": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+      "publishedAt": null
+    },
+    {
+      "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season. First up is last-placed Cadillac, which moved mountains to reach F1 only to find out ",
+      "publishedAt": "2026-12-24T17:11:07.000Z"
     }
   ],
   "quotes": [
