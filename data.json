@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-25T19:58:08.371Z",
+    "generatedAt": "2026-12-26T10:42:01.226Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,10 +1121,24 @@
   },
   "news": [
     {
-      "title": "Haas’ best and worst moments from 2026",
-      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+      "title": "Alpine’s best and worst moments from 2026",
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
       "source": "Formula 1",
-      "excerpt": "It was a season of ups and downs for Haas in 2026.",
+      "excerpt": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+      "publishedAt": null
+    },
+    {
+      "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+      "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the construct",
+      "publishedAt": "2026-12-26T09:30:31.000Z"
+    },
+    {
+      "title": "The incredible stats behind the 2026 F1 season",
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+      "source": "Formula 1",
+      "excerpt": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
       "publishedAt": null
     },
     {
@@ -1135,10 +1149,10 @@
       "publishedAt": "2026-12-25T16:00:03.000Z"
     },
     {
-      "title": "10 of the best F1 Secret Santa gifts",
-      "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+      "title": "Haas’ best and worst moments from 2026",
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
       "source": "Formula 1",
-      "excerpt": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+      "excerpt": "It was a season of ups and downs for Haas in 2026.",
       "publishedAt": null
     },
     {
@@ -1147,20 +1161,6 @@
       "source": "Motorsport",
       "excerpt": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his raci",
       "publishedAt": "2026-12-25T15:30:05.000Z"
-    },
-    {
-      "title": "Audi’s best and worst moments from 2026",
-      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
-      "source": "Formula 1",
-      "excerpt": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
-      "publishedAt": null
-    },
-    {
-      "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up. A new Hon",
-      "publishedAt": "2026-12-25T14:00:04.000Z"
     }
   ],
   "quotes": [
