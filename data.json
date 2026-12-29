@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generatedAt": "2026-12-28T20:57:06.983Z",
+    "generatedAt": "2026-12-29T11:24:05.614Z",
     "sources": [
       "Jolpica F1 API",
       "Formula 1 RSS",
@@ -1121,6 +1121,34 @@
   },
   "news": [
     {
+      "title": "The F1 team bosses choose their top 10 drivers of 2026",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+      "source": "Formula 1",
+      "excerpt": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
+      "publishedAt": null
+    },
+    {
+      "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+      "url": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive Benedet",
+      "publishedAt": "2026-12-29T11:16:50.000Z"
+    },
+    {
+      "title": "Red Bull’s best and worst moments from 2026",
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+      "source": "Formula 1",
+      "excerpt": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+      "publishedAt": null
+    },
+    {
+      "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "source": "Motorsport",
+      "excerpt": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend. The Ens",
+      "publishedAt": "2026-12-29T09:04:15.000Z"
+    },
+    {
       "title": "McLaren’s best and worst moments from 2026",
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
       "source": "Formula 1",
@@ -1133,34 +1161,6 @@
       "source": "Motorsport",
       "excerpt": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies follow",
       "publishedAt": "2026-12-28T20:25:41.000Z"
-    },
-    {
-      "title": "The key moments from an unforgettable 2026 season",
-      "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
-      "source": "Formula 1",
-      "excerpt": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
-      "publishedAt": null
-    },
-    {
-      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start mea",
-      "publishedAt": "2026-12-28T19:00:04.000Z"
-    },
-    {
-      "title": "The F1 drivers who outperformed their odds in 2026",
-      "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
-      "source": "Formula 1",
-      "excerpt": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
-      "publishedAt": null
-    },
-    {
-      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-      "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "source": "Motorsport",
-      "excerpt": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1",
-      "publishedAt": "2026-12-28T18:00:03.000Z"
     }
   ],
   "quotes": [
